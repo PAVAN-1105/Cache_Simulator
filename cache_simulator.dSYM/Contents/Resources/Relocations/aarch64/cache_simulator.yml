@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/pavan/Downloads/cache_simulator/cache_simulator'
+relocations:     []
+...
